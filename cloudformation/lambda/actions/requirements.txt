@@ -1,0 +1,1 @@
+# No dependencies needed - boto3 is provided by the Lambda runtime

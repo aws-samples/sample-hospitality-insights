@@ -1,0 +1,81 @@
+.ci-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.ci-card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+}
+
+/* Keyword Rankings */
+.keyword-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.keyword-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.keyword-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.keyword-rank {
+  font-weight: 600;
+  color: #667eea;
+  min-width: 2rem;
+  font-size: 0.875rem;
+}
+
+.keyword-name {
+  font-weight: 500;
+  color: #1e293b;
+  flex: 1;
+}
+
+.keyword-neg-pct {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.keyword-bar-track {
+  height: 6px;
+  background: #f1f5f9;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.keyword-bar-fill {
+  height: 100%;
+  background: #ef4444;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.keyword-counts {
+  display: flex;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+}
+
+.count-neg { color: #ef4444; }
+.count-pos { color: #22c55e; }
+.count-neu { color: #94a3b8; }
+.count-sep { color: #cbd5e1; }

@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# AWS SAM
+.aws-sam/
+samconfig.toml
+cloudformation/.aws-sam/
+cloudformation/sam-build/
+cloudformation/templates/packaged-*.yaml
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# Frontend build
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production.local
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# CloudFormation
+cloudformation/config/*.json
+!cloudformation/config/example.json
+
+# Secrets
+secrets/
+*.pem
+*.key
+
+# AI-DLC internal files (development artifacts)
+aidlc-docs/
+.aidlc-rule-details/
+.kiro/
+
+# OS
+Thumbs.db
+
+# Backlog
+BACKLOG.md
+
+# Private steering notes (not for repo)
+.kiro/steering/opensource-checklist.md
+
+# Internal CI/CD pipeline (contains account-specific variables, SSO config, RUM IDs)
+.gitlab-ci.yml
+
+# Gitleaks ignore file (references internal commit SHAs)
+.gitleaksignore
+
+# SAM build artifact (contains local absolute paths)
+cloudformation/build.toml
+
+# Generated Draw.io diagram (not part of the solution source)
+architecture_diagram.xml
